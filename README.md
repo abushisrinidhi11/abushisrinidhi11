@@ -1,6 +1,8 @@
 [![Srinidhi Abushi — Full stack developer working with AI in Hyderabad, India](./banner.svg)](https://abushi-srinidhi.vercel.app/)
 
-# Hey, I’m Srinidhi 👋
+# Hey, I’m Srinidhi Abushi 👋
+
+I also use **Abushi Srinidhi**. [View my portfolio](https://abushi-srinidhi.vercel.app/) · [Explore my projects](https://abushi-srinidhi.vercel.app/projects)
 
 I build web applications and the APIs behind them. At **BizAcuity Solutions**, I work on a performance review application. Before that, I built car search, real-time updates and payments for **RideAway** during my internship at **Zapcom Solutions**.
 
